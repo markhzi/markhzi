@@ -1,0 +1,51 @@
+{
+  "username": "markhzi",
+  "name": "MARK",
+  "role": "Software & Systems Engineer who builds logistics platforms end to end.",
+  "location": "Bac Ninh, Vietnam",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0, "y": 150, "size": 1636 },
+    "outline": [
+      [332, 1007], [302, 907], [237, 786], [217, 645], [232, 524], [272, 443], [383, 373], [544, 363],
+      [564, 272], [625, 191], [725, 121], [826, 111], [957, 181], [1068, 222], [1179, 292], [1249, 373],
+      [1300, 473], [1350, 604], [1360, 705], [1330, 836], [1320, 937], [1355, 987], [1355, 1088],
+      [1330, 1189], [1295, 1259], [1259, 1410], [1199, 1572], [1189, 1662], [1199, 1830], [560, 1830],
+      [575, 1763], [559, 1572], [504, 1491], [443, 1360], [413, 1300], [363, 1209], [337, 1098]
+    ]
+  },
+  "about": [
+    { "message": "building a 23-module logistics platform as the sole engineer at Fastong Supply Chain Vietnam", "date": "2026-12" },
+    { "message": "shipped a real-time GPS API gateway for 160+ trucks", "date": "2026" },
+    { "message": "joined Fastong and designed the Admin, TMS and FMS portals", "date": "2025-09" },
+    { "message": "graduated with an e-commerce thesis scored 8.5/10 and deployed to production", "date": "2025-06" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "React", "icon": "react" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "Railway", "icon": "railway" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Jest", "icon": "jest" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "colours": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
