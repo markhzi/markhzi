@@ -15,10 +15,11 @@
     ]
   },
   "about": [
-    { "message": "building a 23-module logistics platform as the sole engineer at Fastong Supply Chain Vietnam", "date": "2026-12" },
-    { "message": "shipped a real-time GPS API gateway for 160+ trucks", "date": "2026" },
-    { "message": "joined Fastong and designed the Admin, TMS and FMS portals", "date": "2025-09" },
-    { "message": "graduated with an e-commerce thesis scored 8.5/10 and deployed to production", "date": "2025-06" }
+    { "title": "Software & Systems Engineer", "company": "Fastong Supply Chain Vietnam", "dates": "2025-11 - now" },
+    { "title": "Full-stack Developer, Marketing & CX Systems", "company": "Fastong Supply Chain Vietnam", "dates": "2025-09 - 2025-10" },
+    { "title": "Full-stack Web Developer & Digital Growth", "company": "Self-employed", "dates": "2021-09 - 2025-09" },
+    { "title": "Full-stack Developer, Graduation Thesis & R&D", "company": "KSE Software Company", "dates": "2024-12 - 2025-06" },
+    { "title": "PHP/Laravel Web Developer (Intern)", "company": "DEHA Vietnam JSC", "dates": "2024-07 - 2024-11" }
   ],
   "stack": [
     { "name": "TypeScript", "icon": "typescript" },

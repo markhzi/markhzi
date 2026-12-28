@@ -401,40 +401,47 @@ card({ file: 'header', width: FULL, height: 420, loop: 14, build: 4, alt: `${con
   c.text(gx + 32, y, config.location, { size: 22, fill: c.c.muted, cls: c.anim('rise', 3) });
 });
 
-// 2. About
+// 2. About: work experience as a git log
 {
   const size = 22;
   const char = size * 0.6;
-  const [hashX, messageX, dateX] = [96, 96 + 9 * char, FULL - 40];
+  const [hashX, titleX, datesX] = [96, 96 + 9 * char, FULL - 40];
   const head = '(HEAD -> main) ';
-  const width = dateX - 9 * char - messageX;
+  const width = datesX - (Math.max(...config.about.map((a) => a.dates.length)) + 2) * char - titleX;
   let y = 116;
   const commits = config.about.map((entry, i) => {
-    const lines = wrap(entry.message, size, width, i ? width : width - head.length * char);
-    const commit = { ...entry, lines, y, hash: createHash('sha1').update(entry.message + entry.date).digest('hex').slice(0, 7) };
-    y += lines.length * 32 + 24;
+    const title = wrap(entry.title, size, width, i ? width : width - head.length * char);
+    const company = wrap(entry.company, size, width);
+    const hash = createHash('sha1').update(entry.title + entry.company + entry.dates).digest('hex').slice(0, 7);
+    const commit = { title, company, dates: entry.dates, y, hash };
+    y += (title.length + company.length) * 32 + 24;
     return commit;
   });
-  const alt = 'About, newest first: ' + config.about.map((a) => `${a.message} (${a.date})`).join('; ');
+  const alt = 'Work experience, newest first: ' + config.about.map((a) => `${a.title}, ${a.company} (${a.dates})`).join('; ');
   card({ file: 'about', width: FULL, height: y - 12, build: 3.4, alt }, (c) => {
     const sq = c.c.squares;
     c.title('$ git log --graph');
     const [first, last] = [commits[0].y - 8, commits.at(-1).y - 8];
     const start = (at) => 0.2 + ((at - first) / Math.max(1, last - first)) * 2.6;
     const line = [];
-    for (let at = first + 17; at < last - 12; at += 9) {
-      if (commits.some((k) => Math.abs(k.y - 8 - at) < 14)) continue;
-      line.push({ x: 56, y: at - 3, size: 6, fill: sq[2], t: start(at) });
-    }
+    commits.slice(1).forEach((k, i) => {
+      const [from, to] = [commits[i].y - 8 + 17, k.y - 8 - 17];
+      const steps = Math.round((to - from) / 9);
+      for (let j = 0; j <= steps; j++) {
+        const at = from + ((to - from) * j) / steps;
+        line.push({ x: 56, y: at - 3, size: 6, fill: sq[2], t: start(at) });
+      }
+    });
     c.squares(line);
     commits.forEach((k, i) => {
       const t = start(k.y - 8);
       c.squares([{ x: 49, y: k.y - 18, size: 20, fill: i ? sq[3] : sq[4], t }]);
       const cls = c.anim('rise', t + 0.1);
       c.text(hashX, k.y, k.hash, { size, fill: c.theme === 'dark' ? sq[4] : sq[3], cls });
-      if (!i) c.text(messageX, k.y, head.trim(), { size, bold: true, fill: c.theme === 'dark' ? sq[4] : sq[3], cls });
-      k.lines.forEach((text, l) => c.text(messageX + (!i && !l ? head.length * char : 0), k.y + l * 32, text, { size, cls }));
-      c.text(dateX, k.y, k.date, { size, fill: c.c.muted, anchor: 'end', cls });
+      if (!i) c.text(titleX, k.y, head.trim(), { size, bold: true, fill: c.theme === 'dark' ? sq[4] : sq[3], cls });
+      k.title.forEach((text, l) => c.text(titleX + (!i && !l ? head.length * char : 0), k.y + l * 32, text, { size, bold: true, cls }));
+      k.company.forEach((text, l) => c.text(titleX, k.y + (k.title.length + l) * 32, text, { size, fill: c.c.muted, cls }));
+      c.text(datesX, k.y, k.dates, { size, fill: c.c.muted, anchor: 'end', cls });
     });
   });
 }

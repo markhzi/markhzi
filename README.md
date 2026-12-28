@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, newest first: building a 23-module logistics platform as the sole engineer at Fastong Supply Chain Vietnam (2026-12); shipped a real-time GPS API gateway for 160+ trucks (2026); joined Fastong and designed the Admin, TMS and FMS portals (2025-09); graduated with an e-commerce thesis scored 8.5/10 and deployed to production (2025-06)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Work experience, newest first: Software &amp; Systems Engineer, Fastong Supply Chain Vietnam (2025-11 - now); Full-stack Developer, Marketing &amp; CX Systems, Fastong Supply Chain Vietnam (2025-09 - 2025-10); Full-stack Web Developer &amp; Digital Growth, Self-employed (2021-09 - 2025-09); Full-stack Developer, Graduation Thesis &amp; R&amp;D, KSE Software Company (2024-12 - 2025-06); PHP/Laravel Web Developer (Intern), DEHA Vietnam JSC (2024-07 - 2024-11)"></picture>
 </p>
 
 <p align="center">
