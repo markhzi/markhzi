@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 3,621 contributions. Current streak: 39 days. Longest streak: 39 days, 24 Nov 2026 – 1 Jan 2027"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 3,691 contributions. Current streak: 40 days. Longest streak: 40 days, 24 Nov 2026 – 2 Jan 2027"></picture>
 </p>
 
 <p align="center">
